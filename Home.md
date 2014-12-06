@@ -1,16 +1,14 @@
-## Welcome to the EMC_Condenser wiki! [WIP]
+## Welcome to the EMC Condenser wiki!
 
-EMC Condenser is an EE3 addon, that adds EMC Condenser, block, that you can use to turn your piles of Dirt and Cobblestone into Diamonds!
+EMC Condenser is an EE3 addon, that adds EMC Condenser, block, that you can use to turn your piles of Dirt into Diamonds!
 
-I also added Aludel recipes plugin, so you can see under the item in tool tips, what you need to make this item.
-
-Resources
+# Resources
  - Minium Star - Used in EMC Condenser as recipe component
  - UnUnSeptium - Made from all primal elements
  - Used in Aludel to make XP Bottles.
 
 
-Blocks
+# Blocks
 
  - UnUnSeptium Block - User in crafting recipes, also can be used as bookshelf, except, it's 3x better. So 6 blocks is equal to full set of regular bookshelves.
 
@@ -18,23 +16,20 @@ Blocks
  - EMC Condenser
 
 
-UnUnseptium Tools
+# Tools:
 
-(...) - Available Aludel infusions
-Fire Aspect - 8 Blaze rods (can smelt mined blocks)
-Area mode - 8 UnUnSeptium blocks (can mine blocks in 3x3x3 area)
-
- - UUS. Sword - (Fire Aspect)
- - UUS. Pickaxe - (Fire Aspect, Area mode)
- - UUS. Axe - (Area mode)
- - UUS. Shovel - (Fire Aspect, Area mode)
- - UUS. Hoe - (Area mode)
- - UUS. Smasher - (Fire Aspect, Area mode)
+ - UnUnseptium Sword
+ - UUS. Pickaxe
+ - UUS. Axe
+ - UUS. Shovel
+ - UUS. Hoe
+ - UUS. Smasher
+ - UUS. Bow
 
 
 UnUnSeptium Tools can be charged with EMC Battery, by default 64 emc for 1 damage point.
 
-Other Items
+# Other Items
 
  - EMC Battery
 
@@ -51,3 +46,13 @@ If your food level drop below max, if will feed you 1 half steak for 128 emc.
 The band can be placed in Baubles bottom slot.
 Basicly, a magnet. It wont drag items towards you, it will just insert them in your inventory.
 Perfect for mining platform under you or mining ores above lava.
+
+## Technical stuff
+
+# Configs
+
+Almost everything in this mod is configurable, see config/LatMod/EMC_Condenser.cfg
+
+# Condenser Blacklist
+
+You can blacklist items from condenser, using either item ID or Ore Dictionary names
