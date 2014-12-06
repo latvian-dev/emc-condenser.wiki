@@ -1,14 +1,14 @@
-## Welcome to the EMC Condenser wiki!
+# Welcome to the EMC Condenser wiki!
 
 EMC Condenser is an EE3 addon, that adds EMC Condenser, block, that you can use to turn your piles of Dirt into Diamonds!
 
-# Resources
+## Resources
  - Minium Star - Used in EMC Condenser as recipe component
  - UnUnSeptium - Made from all primal elements
  - Used in Aludel to make XP Bottles.
 
 
-# Blocks
+## Blocks
 
  - UnUnSeptium Block - User in crafting recipes, also can be used as bookshelf, except, it's 3x better. So 6 blocks is equal to full set of regular bookshelves.
 
@@ -16,7 +16,7 @@ EMC Condenser is an EE3 addon, that adds EMC Condenser, block, that you can use 
  - EMC Condenser
 
 
-# Tools:
+## Tools:
 
  - UnUnseptium Sword
  - UUS. Pickaxe
@@ -29,7 +29,7 @@ EMC Condenser is an EE3 addon, that adds EMC Condenser, block, that you can use 
 
 UnUnSeptium Tools can be charged with EMC Battery, by default 64 emc for 1 damage point.
 
-# Other Items
+## Other Items
 
  - EMC Battery
 
@@ -47,12 +47,12 @@ The band can be placed in Baubles bottom slot.
 Basicly, a magnet. It wont drag items towards you, it will just insert them in your inventory.
 Perfect for mining platform under you or mining ores above lava.
 
-## Technical stuff
+# Technical stuff
 
-# Configs
+## Configs
 
 Almost everything in this mod is configurable, see config/LatMod/EMC_Condenser.cfg
 
-# Condenser Blacklist
+## Condenser Blacklist
 
 You can blacklist items from condenser, using either item ID or Ore Dictionary names
