@@ -5,16 +5,12 @@ EMC Condenser is an EE3 addon, that adds EMC Condenser, block, that you can use 
 ## Resources
  - Minium Star - Used in EMC Condenser as recipe component
  - UnUnSeptium - Made from all primal elements
- - Used in Aludel to make XP Bottles.
-
 
 ## Blocks
 
  - UnUnSeptium Block - User in crafting recipes, also can be used as bookshelf, except, it's 3x better. So 6 blocks is equal to full set of regular bookshelves.
-
-
  - EMC Condenser
-
+ - [WIP] Tool Infuser
 
 ## Tools:
 
